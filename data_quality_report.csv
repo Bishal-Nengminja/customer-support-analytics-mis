@@ -1,0 +1,9 @@
+Check,Result,Interpretation
+Total records,3000,Synthetic ticket records generated
+Total columns,17,Includes original and derived reporting fields
+Duplicate Ticket IDs,0,Expected 0
+Missing Ticket IDs,0,Expected 0
+Missing Resolution Time,701,Expected for unresolved tickets
+Missing CSAT,701,Expected for unresolved tickets
+Resolved tickets,2299,Tickets with resolved status
+Unresolved tickets,701,Open plus pending tickets
